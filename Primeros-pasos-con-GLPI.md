@@ -70,6 +70,17 @@ La interfaz GLPI se compone de diferentes áreas que agrupan las funcionalidades
 
 1. El menú de usuario te permite gestionar tus preferencias, acceder a la ayuda, cambiar el idioma actual, modificar tu perfil y entidad actuales y desconectarte.
 1. El menú principal le permite navegar por los diferentes módulos.
-1. El rastro de migas de pan le permite localizar el contexto de uso del área de trabajo principal.
+1. El botón de inicio (home) le permite localizar el contexto de uso del área de trabajo principal.
 1. El área de trabajo principal es el espacio privilegiado de interacción con la aplicación.
 1. El cuadro de búsqueda permite realizar una búsqueda global en cualquier momento.
+
+### Gestione su contraseña
+El formulario de cambio de contraseña se encuentra en las [preferencias de usuario](https://glpi-user-documentation.readthedocs.io/fr/latest/first-steps/preferences.html).
+
+Debe introducir y confirmar su contraseña antes de la validación. El administrador puede desactivar esta función, por lo que el área de cambio de contraseña no aparece en este caso.
+
+En caso de que el usuario haya olvidado su contraseña, se le ofrece la posibilidad de restablecerla desde la página de inicio de sesión. El enlace sólo está presente si las notificaciones están activadas.
+
+Sólo los usuarios con una dirección de correo electrónico definida en GLPI y que no se autentiquen a través de una fuente externa (LDAP, servidor de correo, etc.) pueden utilizar esta funcionalidad. Una vez realizada la solicitud de renovación mediante la introducción de su dirección de correo electrónico, el usuario recibe un correo electrónico en el que se le proporciona un enlace que le permite restablecer su contraseña.
+
+Las contraseñas deben seguir la política de seguridad definida. A continuación, se realiza una comprobación en tiempo real de la contraseña introducida.
