@@ -80,7 +80,7 @@ La [documentación de instalación](https://glpi-install.readthedocs.io/) de GLP
   * glpi:tools:check_database_schema_consistency
   * glpi:tools:delete_orphan_logs
 
-### Licencia de la documentación
+## Licencia de la documentación
 Esta documentación se distribuye bajo los términos de la Licencia [Creative Commons License Attribution-ShareAlike 3.0 France (CC BY-SA 3.0 FR)](https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en).
 
 Para conocer los términos completos de la licencia, consulte https://creativecommons.org/licenses/by-sa/3.0/fr/legalcode.
