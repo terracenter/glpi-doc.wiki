@@ -25,7 +25,44 @@ Todo lo que necesita saber para empezar con GLPI.
   * Utilizar la vista de tabla
   * Realizar acciones masivas
   * Búsqueda rápida
+* Búsquedas guardadas
+  * Visualización de contadores
+  * Configuración de alertas
+* Administración de los controles de acceso
+* Conclusión
+  * Catálogo de plugins
+  * Plataformas de debate
+  * Socios del proyecto GLPI
 
+## General
+### Elija un navegador web
+GLPI requiere el uso de un navegador web.
 
+El funcionamiento óptimo de la aplicación se obtiene utilizando un navegador moderno que cumpla los estándares web.
 
+Se admiten los siguientes navegadores web:
 
+* Edge
+* Firefox (incluidas las 2 últimas versiones ESR)
+* Chrome
+
+GLPI también funciona en móviles; por lo general, es compatible con las versiones móviles de los navegadores compatibles.
+
+### Cómo conectarse
+Abra su navegador y vaya a la página de inicio de GLPI (https://{glpi_address}/).
+
+El acceso a todas las funciones de la aplicación requiere autenticación. Es posible que un usuario no autenticado pueda acceder a determinadas funciones si GLPI se ha configurado para permitirlo:
+* Consulte las preguntas frecuentes,
+* Abrir un ticket,
+* ...
+
+En función del perfil del usuario autenticado, se le mostrará la interfaz estándar o la interfaz simplificada.
+
+### Finalizar la sesión
+Para cerrar la sesión, haga clic en el botón Cerrar sesión situado en la parte superior derecha de la pantalla. Una vez cerrada la sesión, se le redirigirá a la página de inicio de sesión.
+
+Comprender la interfaz
+Dependiendo del perfil del usuario, algunos menús y contenidos pueden diferir, pero la lógica de la interfaz sigue siendo la misma.
+
+La interfaz GLPI se compone de diferentes áreas que agrupan las funcionalidades de la aplicación según su naturaleza.
+![https://glpi-user-documentation.readthedocs.io/fr/latest/_images/main-ui.png](Interface principal)
