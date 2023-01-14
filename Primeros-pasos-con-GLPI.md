@@ -65,4 +65,11 @@ Comprender la interfaz
 Dependiendo del perfil del usuario, algunos menús y contenidos pueden diferir, pero la lógica de la interfaz sigue siendo la misma.
 
 La interfaz GLPI se compone de diferentes áreas que agrupan las funcionalidades de la aplicación según su naturaleza.
-![https://glpi-user-documentation.readthedocs.io/fr/latest/_images/main-ui.png](Interface principal)
+
+![Interfaz principal](https://glpi-user-documentation.readthedocs.io/fr/latest/_images/main-ui.png)
+
+1. El menú de usuario te permite gestionar tus preferencias, acceder a la ayuda, cambiar el idioma actual, modificar tu perfil y entidad actuales y desconectarte.
+1. El menú principal le permite navegar por los diferentes módulos.
+1. El rastro de migas de pan le permite localizar el contexto de uso del área de trabajo principal.
+1. El área de trabajo principal es el espacio privilegiado de interacción con la aplicación.
+1. El cuadro de búsqueda permite realizar una búsqueda global en cualquier momento.
