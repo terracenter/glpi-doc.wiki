@@ -164,17 +164,29 @@ Existen atajos de teclado que le permiten navegar de un módulo / submódulo a o
 * Configurar
   * n => Desplegables
 
+**Nota**
+La combinación de teclas a asociar a estos atajos varía en función de los sistemas operativos y navegadores utilizados. He aquí algunos ejemplos según los navegadores:
 
+* Mozilla Firefox / Chrome:
 
+  Pulsar simultáneamente las teclas Alt, Mayúsculas y el atajo deseado.
 
+* Opera
+ 
+   Pulse simultáneamente las teclas Esc, Mayús y el atajo deseado.
 
+Además, desde la versión 9.2, GLPI ofrece una navegación con búsqueda aproximada (fuzzy) accesible desde el atajo de teclado Ctrl + Alt + G. Esto abrirá una ventana modal que le permitirá filtrar, mediante un campo de búsqueda, todos los menús de GLPI (todos los niveles están presentes, tiene por ejemplo acceso al 3er nivel como los desplegables o los componentes).
 
+![búsqueda aproximada](https://glpi-user-documentation.readthedocs.io/fr/latest/_images/fuzzyglpi.png)
 
+## Interfaces de usuario
+**Nota**
+La elección de la interfaz por defecto, así como la visibilidad de los diferentes módulos, puede configurarse en los perfiles o desde las preferencias del usuario.
 
+## Interfaz estándar
+Esta es la interfaz principal de la aplicación. Todos los módulos están disponibles, pero existen límites en función de la configuración del perfil.
 
-
-
-
+https://glpi-user-documentation.readthedocs.io/fr/latest/first-steps/interfaces.html   quede aqui
 
 
 
