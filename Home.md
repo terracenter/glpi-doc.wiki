@@ -80,9 +80,20 @@ La [documentación de instalación](https://glpi-install.readthedocs.io/) de GLP
 * glpi:tools:check_database_schema_consistency
 * glpi:tools:delete_orphan_logs
 
+### Licencia de la documentación
+Esta documentación se distribuye bajo los términos de la Licencia [Creative Commons License Attribution-ShareAlike 3.0 France (CC BY-SA 3.0 FR)](https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en).
 
+Para conocer los términos completos de la licencia, consulte https://creativecommons.org/licenses/by-sa/3.0/fr/legalcode.
 
+Usted es libre de:
 
+* Compartir: copiar y redistribuir el material en cualquier medio o formato.
+* Adaptar: remezclar, transformar y utilizar el material para cualquier fin, incluso comercial.
+El licenciante no puede revocar estas libertades siempre que usted respete los términos de la licencia.
+
+* Atribución - Debe dar el crédito correspondiente, proporcionar un enlace a la licencia e indicar si se han realizado cambios. Puede hacerlo de cualquier manera razonable, pero no de forma que sugiera que el licenciante le respalda a usted o a su uso.
+* Compartir igual - Si remezcla, transforma o construye sobre el material, debe distribuir sus contribuciones bajo la misma licencia que el original.
+Sin restricciones adicionales - No puede aplicar términos legales o medidas tecnológicas que restrinjan legalmente a otros hacer cualquier cosa que la licencia permita.
 
 
 
