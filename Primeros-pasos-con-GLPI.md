@@ -61,7 +61,7 @@ En función del perfil del usuario autenticado, se le mostrará la interfaz est�
 ### Finalizar la sesión
 Para cerrar la sesión, haga clic en el botón Cerrar sesión situado en la parte superior derecha de la pantalla. Una vez cerrada la sesión, se le redirigirá a la página de inicio de sesión.
 
-Comprender la interfaz
+## Comprender la interfaz
 Dependiendo del perfil del usuario, algunos menús y contenidos pueden diferir, pero la lógica de la interfaz sigue siendo la misma.
 
 La interfaz GLPI se compone de diferentes áreas que agrupan las funcionalidades de la aplicación según su naturaleza.
@@ -74,7 +74,7 @@ La interfaz GLPI se compone de diferentes áreas que agrupan las funcionalidades
 1. El área de trabajo principal es el espacio privilegiado de interacción con la aplicación.
 1. El cuadro de búsqueda permite realizar una búsqueda global en cualquier momento.
 
-### Gestione su contraseña
+## Gestione su contraseña
 El formulario de cambio de contraseña se encuentra en las [preferencias de usuario](https://glpi-user-documentation.readthedocs.io/fr/latest/first-steps/preferences.html).
 
 Debe introducir y confirmar su contraseña antes de la validación. El administrador puede desactivar esta función, por lo que el área de cambio de contraseña no aparece en este caso.
@@ -84,3 +84,103 @@ En caso de que el usuario haya olvidado su contraseña, se le ofrece la posibili
 Sólo los usuarios con una dirección de correo electrónico definida en GLPI y que no se autentiquen a través de una fuente externa (LDAP, servidor de correo, etc.) pueden utilizar esta funcionalidad. Una vez realizada la solicitud de renovación mediante la introducción de su dirección de correo electrónico, el usuario recibe un correo electrónico en el que se le proporciona un enlace que le permite restablecer su contraseña.
 
 Las contraseñas deben seguir la política de seguridad definida. A continuación, se realiza una comprobación en tiempo real de la contraseña introducida.
+
+## Gestione sus preferencias
+Se puede acceder a las preferencias del usuario desde la pestaña Preferencias del formulario de usuario haciendo clic en su nombre en la parte superior derecha de la interfaz, desde cualquier página.
+
+Cada usuario autenticado tiene la posibilidad de modificar sus _preferencias_ si dispone del derecho de **actualización (Personalizar) en su perfil**.
+
+**Nota**
+Estas opciones anulan las establecidas por defecto en la configuración general. Para más información sobre las opciones disponibles, consulte la [documentación de la configuración general](Pendiente).
+
+### Pestaña principal
+![Pestaña principal](https://glpi-user-documentation.readthedocs.io/fr/latest/_images/userprefs-main.png)
+
+Aquí el usuario puede modificar la información personal habitual:
+* Apellidos
+* Nombre de pila
+* Dirección de correo electrónico
+* Números de teléfono
+* Ubicación
+* Idioma
+* ...
+
+**Nota**
+Algunos campos no pueden modificarse si proceden de un directorio LDAP.
+
+Un usuario puede añadir direcciones de correo electrónico y seleccionar la dirección predeterminada, que se utilizará para enviar notificaciones.
+
+También pueden especificar algunos comportamientos predeterminados de la aplicación, como el perfil y la entidad seleccionados. También pueden desactivar las notificaciones para las acciones que realicen.
+
+En función de los perfiles, el usuario experimentado también puede elegir salir del modo normal de la aplicación. En el modo de depuración, GLPI muestra los errores, todos los valores de las variables, las consultas SQL, etc. Es útil activar este modo en caso de mal funcionamiento de GLPI. De este modo, se puede comunicar un máximo de información a los desarrolladores. Este modo también permite disponer de información adicional sobre distintos objetos en una pestaña específica (notificaciones, etc.).
+
+### Ficha Personalización
+![Ficha Personalización](https://glpi-user-documentation.readthedocs.io/fr/latest/_images/userprefs-custom.png)
+
+Esta pestaña permite modificar las preferencias generales de visualización aplicadas a un usuario determinado. Estos parámetros tienen prioridad sobre los definidos en la configuración general.
+
+**Nota**
+El valor Número de resultados por página mostrado aquí no puede superar el valor máximo establecido en las opciones generales de visualización.
+
+Tenga en cuenta que la sección Clave de acceso remoto le permite regenerar la clave de seguridad utilizada para acceder a los flujos privados ofrecidos por GLPI. Actualmente los flujos ICAL y WEBCAL de la planificación están protegidos por esta clave de seguridad que está integrada en la url.
+
+## Ficha Vista personal
+Lista las vistas personalizadas definidas en los objetos por el usuario. En concreto, permite eliminar las vistas personales definidas para volver a las vistas globales.
+
+## Navegar por los módulos GLPI
+Las distintas funciones de GLPI se han agrupado en varios módulos, construidos en torno a contextos de uso similares. La barra superior de la interfaz permite navegar entre estos módulos:
+
+* El [módulo Activos permite](Pendiente) acceder a los distintos materiales inventariados,
+* El [módulo de Asistencia](Pendiente) le permite crear y supervisar tickets, problemas y cambios; así como ver estadísticas.
+* El [Pendiente](módulo Gestión) permite gestionar contactos, proveedores, presupuestos, contratos y documentos.
+* El [módulo Herramientas](Pendiente) permite gestionar proyectos, notas, la base de conocimientos, reservas, canales RSS y ver informes.
+* El [módulo Administración](Pendiente) permite administrar usuarios, grupos, entidades, perfiles, reglas y diccionarios. También permite gestionar la cola de correo electrónico.
+* El [módulo Configuración](Pendiente) permite acceder a las opciones de configuración general de GLPI: notificaciones, recopiladores, tareas automáticas, autenticación, plugins, enlaces externos, SLA, gestión de títulos, componentes, así como el control de la unicidad de los campos.
+
+Los menús presentados varían en función de las autorizaciones del usuario conectado. El contexto de navegación se presenta al usuario en el área del botón de inicio.
+
+**Nota**
+En la parte inferior derecha encontrará un botón que le permitirá volver rápidamente a la parte superior de la página en caso necesario.
+
+Existen atajos de teclado que le permiten navegar de un módulo / submódulo a otro. Aquí está la lista de estos atajos:
+
+* 1 => Inicio
+* Activos
+  * o => Ordenadores
+  * s => Software
+* Asistencia
+  * t => Tickets
+  * a => Estadísticas
+  * p => Planificación
+* Gestión
+  * d => Documentos
+*Herramientas
+  * b => Base de conocimientos
+  * r => Reservas
+  * e => Informes
+* Administración
+  * u => Usuarios
+  * g => Grupos
+* Configurar
+  * n => Desplegables
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
