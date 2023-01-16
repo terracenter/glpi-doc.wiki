@@ -277,7 +277,7 @@ La búsqueda básica permite realizar múltiples búsquedas configuradas y orden
 * before,
 * after.
 
-La búsqueda por fechas permite especificar una fecha concreta (Especificar una fecha) o definirla en relación con la fecha actual (Ahora, + o - X hora(s), día(s), mes o año(s)). También es posible especificar una búsqueda antes o después de una fecha determinada, según intervalos definidos (Lunes, Último sábado, Comienzo de mes, Comienzo de año, Comienzo de año, etc.).
+> La búsqueda por fechas permite especificar una fecha concreta (Especificar una fecha) o definirla en relación con la fecha actual (Ahora, + o - X hora(s), día(s), mes o año(s)). También es posible especificar una búsqueda antes o después de una fecha determinada, según intervalos definidos (Lunes, Último sábado, Comienzo de mes, Comienzo de año, Comienzo de año, etc.).
 
 Para las etiquetas, es posible buscar un valor dado (es). Si los desplegables pueden ser visibles en las sub-entidades, aparecen las opciones bajo y no bajo. Los criterios se añaden con el signo + sobre fondo gris.
 
