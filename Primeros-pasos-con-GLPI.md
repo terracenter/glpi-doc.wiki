@@ -258,4 +258,31 @@ Se pueden configurar las columnas que aparecen en la lista completa del inventar
 
 Esta pestaña también permite restablecer la personalización de la visualización de las diferentes listas. El usuario puede, para cada tipo de objeto, volver a la visualización por defecto borrando esta personalización.
 
+## Búsqueda de información en GLPI
+GLPI dispone de un motor de búsqueda que permite mostrar un conjunto de elementos que satisfacen un determinado número de criterios. Las listas propuestas están paginadas. Se utiliza una barra de navegación en la parte superior e inferior de la lista para definir el número de elementos que se mostrarán por página y para navegar entre páginas.
 
+También se dispone de un motor de búsqueda global (es decir, que puede utilizar datos de objetos de distinto tipo).
+
+Además de la lista de elementos correspondientes a los criterios indicados, estas listas ofrecen algunas funciones adicionales:
+
+* Exportación en diferentes formatos (CSV, PDF, ...)
+* Acciones masivas (Bulk)
+* Un sistema de marcadores para guardar las búsquedas
+
+## Realizar una búsqueda básica
+La búsqueda básica permite realizar múltiples búsquedas configuradas y ordenadas, sobre uno de los tipos del inventario. En función de los datos sobre los que se realiza la búsqueda, se pueden proponer los siguientes operadores:
+* contains,
+* is,
+* is not,
+* before,
+* after.
+
+La búsqueda por fechas permite especificar una fecha concreta (Especificar una fecha) o definirla en relación con la fecha actual (Ahora, + o - X hora(s), día(s), mes o año(s)). También es posible especificar una búsqueda antes o después de una fecha determinada, según intervalos definidos (Lunes, Último sábado, Comienzo de mes, Comienzo de año, Comienzo de año, etc.).
+
+Para las etiquetas, es posible buscar un valor dado (es). Si los desplegables pueden ser visibles en las sub-entidades, aparecen las opciones bajo y no bajo. Los criterios se añaden con el signo + sobre fondo gris.
+
+Por ejemplo, para encontrar ordenadores con más de 1024 MiB de memoria y más del 80% de espacio libre en disco:
+| - | Tipo | Campo | Compración | Valor |
+|--|--|--|--|--|
+| - | Simple | Memory | contains | `> 1024` |
+| AND | Simple | Volumenes - Percentage free | contains | `> 80` |
