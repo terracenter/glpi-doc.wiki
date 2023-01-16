@@ -287,4 +287,47 @@ Por ejemplo, para encontrar ordenadores con más de 1024 MiB de memoria y más d
 | - | Simple | Memory | contains | `> 1024` |
 | AND | Simple | Volumenes - Percentage free | contains | `> 80` |
 
+**Nota**
+Una vez definidos los criterios, la búsqueda se inicia pulsando el botón Buscar.
+
+### Realizar una búsqueda multicriterio
+La búsqueda multicriterio permite afinar la búsqueda ampliándola a otros tipos de objetos mediante la adición de criterios de búsqueda globales. Este tipo de búsqueda se obtiene añadiendo criterios con el signo + sobre fondo blanco.
+
+Por ejemplo, para encontrar ordenadores con más de 1024 MiB de memoria y más del 80% de espacio libre en disco, conectados a un monitor de 17 pulgadas y que tengan instalado el software LibreOffice:
+|  -  |  Tipo  | Campo  | Comparación  | Valor  |
+| ------------ | ------------ | ------------ | ------------ | ------------ |
+|  -  | simple  | Memory (Mio)   | contains  |  `> 1024` |
+|  AND | simple  | Volumes > Percentage free  | contains   | `> 80`  |
+|  AND |  multi | Monitor > Size   |  contains  | `17 ` |
+|  AND |  multi | Software > Name  |contains   |  `LibreOffice` |
+
+### Elementos en la papelera
+Algunos elementos de GLPI se pueden tirar a la papelera. Para visualizarlos con el fin de restaurarlos o eliminarlos definitivamente, haga clic en el icono que representa una papelera. Para volver a la visualización de los elementos activos, haga clic de nuevo en este icono.
+
+`NULL`
+* Encuentra los registros con tal campo vacío con un campo de fecha: <número_de_meses o> número_de_meses
+* Buscar materiales con una fecha límite correspondiente al número de meses
+* Buscar ordenadores con 5 años de antigüedad: La fecha de compra contiene <-60.
+
+`^123`
+Busca los registros que contengan 123 al principio del campo.
+
+**Anuncio**
+En algunos sistemas, hay que teclear ^, la barra espaciadora y luego el primer carácter.
+
+`^Windows`
+Buscar registros que contengan Windows 2000, Windows XP pero no con Windows.
+
+`123$`
+Busca los registros que contengan 123 al final del campo.
+
+`^123$`
+Buscar registros que sólo contengan el texto 123.
+
+**Dos criterios de búsqueda vinculados por el operador** `AND NOT`
+Buscar registros que no coincidan con un criterio (distinto de).
+
+La entidad es " Entidad raíz "
+
+
 
