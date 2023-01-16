@@ -185,14 +185,51 @@ La elección de la interfaz por defecto, así como la visibilidad de los diferen
 
 ## Interfaz estándar
 Esta es la interfaz principal de la aplicación. Todos los módulos están disponibles, pero existen límites en función de la configuración del perfil.
+![Interfaz estándar](https://glpi-user-documentation.readthedocs.io/fr/latest/_images/standard-interface.png)
 
-https://glpi-user-documentation.readthedocs.io/fr/latest/first-steps/interfaces.html   quede aqui
+La página de inicio de la interfaz estándar ofrece una vista resumida para acceder rápidamente a los elementos activos (tickets, notas, planificación, contratos, etc.).
+
+Se divide en 5 vistas:
+
+* Cuadro de mandos (**Dashboard**)
+
+Un cuadro de mandos (**Dashboard**) personalizable 
+
+* Vista personal
+
+Muestra las incidencias abiertas, rechazadas, por procesar, por aprobar (de las que el usuario conectado es el solicitante) o aquellas en las que este usuario tiene una interacción como validador o técnico (en espera de validación, en curso, por cerrar, en espera). Esta vista también le ofrece los asuntos en curso, su calendario y las notas disponibles.
+
+* Vista de grupo
+
+Ofrece la misma información sobre tickets y incidencias que la vista personal, pero utilizando como referencia los grupos a los que pertenece. Dependiendo de su perfil, puede tener o no acceso a los tickets que solicitan sus grupos.
 
 
+* Vista global
+
+Ofrece estadísticas sobre las entradas y salidas según su estado y sobre los contratos según su fecha de vencimiento. También ofrece la vista de las últimas incorporaciones de objetos en GLPI. Dependiendo de la configuración utilizada, los nuevos tickets también pueden presentarse en esta pestaña.
 
 
+* Canal RSS
 
+Propone el contenido de los flujos RSS definidos. Los flujos RSS se gestionan desde el menú "[Herramientas > Flujos RSS](Pendiente)".
 
+**Nota**
+En las vistas Personal y Grupo, sólo se muestran las tablas con información.
 
+**Nota**
+Es posible que aparezcan dos mensajes de seguridad cuando inicie sesión por primera vez después de completar el procedimiento de instalación.
 
+El primero le pide que cambie las contraseñas de las cuentas creadas por defecto en GLPI, el segundo le pide que borre el directorio `glpi/install`. También puede haber uno o más mensajes relacionados con la seguridad o con los cambios necesarios en el esquema de la base de datos.
+![](https://glpi-user-documentation.readthedocs.io/fr/latest/_images/security-messages.png)
 
+Mientras no hayas realizado estas operaciones, los mensajes permanecerán.
+
+* Interfaz simplificada
+Es la interfaz más restrictiva de la aplicación y está pensada más para un usuario final que para un técnico. Por ello, el número de módulos disponibles se reduce al mínimo.
+![Interfaz simplificada](https://glpi-user-documentation.readthedocs.io/fr/latest/_images/simplified-interface.png)
+
+Está destinado a usuarios con permisos muy limitados en la aplicación, como los perfiles integrados de autoservicio y servicio de asistencia.
+
+En la configuración por defecto, un usuario sólo puede, desde esta interfaz, crear tickets, seguir la tramitación de sus tickets, hacer reservas, ver las notas o feeds RSS públicos (o crear notas o feeds privados) y consultar las Preguntas Frecuentes.
+
+La página de inicio ofrece el número de sus entradas según su estado, así como las más populares
