@@ -249,7 +249,7 @@ Algunas pestañas ofrecen una lista de elementos relacionados. Por ejemplo, desd
 
 Los detalles relativos a un registro se muestran en forma de pestañas que agrupan información similar. En el caso de un ordenador, la información financiera y la lista de programas se encuentran en dos pestañas separadas.
 
-## Personalizar la pantalla
+### Personalizar la pantalla
 Se pueden configurar las columnas que aparecen en la lista completa del inventario. Pulse el botón ![](https://glpi-user-documentation.readthedocs.io/fr/latest/_images/change_prefs_button.png). Es posible añadir, eliminar y ordenar las columnas mostradas.
 
 * La vista global se aplica a todos los perfiles que tienen acceso a una parte del inventario: la modificación de esta parte será por tanto visible por todos los usuarios.
@@ -269,7 +269,7 @@ Además de la lista de elementos correspondientes a los criterios indicados, est
 * Acciones masivas (Bulk)
 * Un sistema de marcadores para guardar las búsquedas
 
-## Realizar una búsqueda básica
+### Realizar una búsqueda básica
 La búsqueda básica permite realizar múltiples búsquedas configuradas y ordenadas, sobre uno de los tipos del inventario. En función de los datos sobre los que se realiza la búsqueda, se pueden proponer los siguientes operadores:
 * contains,
 * is,
@@ -277,7 +277,7 @@ La búsqueda básica permite realizar múltiples búsquedas configuradas y orden
 * before,
 * after.
 
-> La búsqueda por fechas permite especificar una fecha concreta (Especificar una fecha) o definirla en relación con la fecha actual (Ahora, + o - X hora(s), día(s), mes o año(s)). También es posible especificar una búsqueda antes o después de una fecha determinada, según intervalos definidos (Lunes, Último sábado, Comienzo de mes, Comienzo de año, Comienzo de año, etc.).
+La búsqueda por fechas permite especificar una fecha concreta (Especificar una fecha) o definirla en relación con la fecha actual (Ahora, + o - X hora(s), día(s), mes o año(s)). También es posible especificar una búsqueda antes o después de una fecha determinada, según intervalos definidos (Lunes, Último sábado, Comienzo de mes, Comienzo de año, Comienzo de año, etc.).
 
 Para las etiquetas, es posible buscar un valor dado (es). Si los desplegables pueden ser visibles en las sub-entidades, aparecen las opciones bajo y no bajo. Los criterios se añaden con el signo + sobre fondo gris.
 
@@ -286,3 +286,5 @@ Por ejemplo, para encontrar ordenadores con más de 1024 MiB de memoria y más d
 |--|--|--|--|--|
 | - | Simple | Memory | contains | `> 1024` |
 | AND | Simple | Volumenes - Percentage free | contains | `> 80` |
+
+
