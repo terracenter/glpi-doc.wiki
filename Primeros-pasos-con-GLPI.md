@@ -233,3 +233,29 @@ Está destinado a usuarios con permisos muy limitados en la aplicación, como lo
 En la configuración por defecto, un usuario sólo puede, desde esta interfaz, crear tickets, seguir la tramitación de sus tickets, hacer reservas, ver las notas o feeds RSS públicos (o crear notas o feeds privados) y consultar las Preguntas Frecuentes.
 
 La página de inicio ofrece el número de sus entradas según su estado, así como las más populares
+
+## Ver y gestionar registros
+La presentación de todas las listas de registros y de todos los detalles relativos a un registro funciona siempre de la misma manera en GLPI. Ya se trate de una lista de ordenadores, teléfonos o entradas, la presentación sigue el mismo principio.
+
+Una lista de elementos puede obtenerse de 2 maneras:
+
+* Desde el motor de búsqueda
+
+Desde el buscador, tras determinar los criterios y validar la búsqueda, se muestra una lista de grabaciones. Por defecto, ningún criterio de búsqueda limita la lista de grabaciones ofrecida y la visualización se limita a los x primeros registros de la lista, lo que es configurable en las preferencias.
+
+* De otra lista
+
+Algunas pestañas ofrecen una lista de elementos relacionados. Por ejemplo, desde una lista de ordenadores, haga clic en el nombre de un ordenador y navegue hasta la pestaña de software. Aparecerá la lista de software instalado en este ordenador.
+
+Los detalles relativos a un registro se muestran en forma de pestañas que agrupan información similar. En el caso de un ordenador, la información financiera y la lista de programas se encuentran en dos pestañas separadas.
+
+## Personalizar la pantalla
+Se pueden configurar las columnas que aparecen en la lista completa del inventario. Pulse el botón ![](https://glpi-user-documentation.readthedocs.io/fr/latest/_images/change_prefs_button.png). Es posible añadir, eliminar y ordenar las columnas mostradas.
+
+* La vista global se aplica a todos los perfiles que tienen acceso a una parte del inventario: la modificación de esta parte será por tanto visible por todos los usuarios.
+
+* La vista personal sólo se aplica al usuario conectado y anula la configuración de la vista global. Esta vista sólo está disponible si tiene el derecho de vista Usuario en lo que respecta a la visualización de los resultados de la búsqueda.
+
+Esta pestaña también permite restablecer la personalización de la visualización de las diferentes listas. El usuario puede, para cada tipo de objeto, volver a la visualización por defecto borrando esta personalización.
+
+
